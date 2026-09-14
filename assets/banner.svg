@@ -20,11 +20,12 @@
     @media (prefers-reduced-motion: reduce) { .flow, .pulse { animation:none; } }
   </style>
 
-  <rect x="1" y="1" width="1278" height="398" rx="20" fill="#0A0F1C" stroke="#1C2637" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1278" height="398" rx="20" fill="#0A0F1C"/>
   <g clip-path="url(#frame)">
     <rect x="1" y="1" width="1278" height="398" fill="url(#dotgrid)"/>
     <ellipse cx="450" cy="204" rx="340" ry="140" fill="url(#warmglow)"/>
   </g>
+  <rect x="1" y="1" width="1278" height="398" rx="20" fill="none" stroke="#26334A" stroke-width="2"/>
 
   <!-- opening tag -->
   <text x="56" y="62" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" letter-spacing="0.3">
@@ -70,7 +71,7 @@
 
   <!-- main task: the name -->
   <rect x="170" y="142" width="560" height="124" rx="16" fill="#101828" stroke="#3A4A63" stroke-width="1.5"/>
-  <text x="450" y="201" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="33" font-weight="800" fill="#EDF2F9" letter-spacing="1">RAFAEL MARINS FLORENZANO</text>
+  <text x="450" y="201" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" fill="#EDF2F9" letter-spacing="1" textLength="500" lengthAdjust="spacingAndGlyphs">RAFAEL MARINS FLORENZANO</text>
   <text x="450" y="236" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#FF6A3D" letter-spacing="5">AI &amp; DATA ENGINEER</text>
 
   <!-- parallel gateway -->
@@ -84,15 +85,15 @@
   <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
     <rect x="920" y="92" width="252" height="56" rx="10" fill="#101828" stroke="#3A4A63" stroke-width="1.5"/>
     <text x="946" y="117" font-size="15" font-weight="700" fill="#EDF2F9" letter-spacing="1">AI SYSTEMS</text>
-    <text x="946" y="136" font-size="11.5" fill="#93A1B5">llm · rag · agents · eval</text>
+    <text x="946" y="136" font-size="12.5" fill="#93A1B5">llm · rag · agents · eval</text>
 
     <rect x="920" y="176" width="252" height="56" rx="10" fill="#101828" stroke="#3A4A63" stroke-width="1.5"/>
     <text x="946" y="201" font-size="15" font-weight="700" fill="#EDF2F9" letter-spacing="1">DATA PLATFORMS</text>
-    <text x="946" y="220" font-size="11.5" fill="#93A1B5">clickhouse · airflow · dbt</text>
+    <text x="946" y="220" font-size="12.5" fill="#93A1B5">clickhouse · airflow · dbt</text>
 
     <rect x="920" y="260" width="252" height="56" rx="10" fill="#101828" stroke="#3A4A63" stroke-width="1.5"/>
     <text x="946" y="285" font-size="15" font-weight="700" fill="#EDF2F9" letter-spacing="1">RESEARCH</text>
-    <text x="946" y="304" font-size="11.5" fill="#93A1B5">post-training · dsl · bpmn</text>
+    <text x="946" y="304" font-size="12.5" fill="#93A1B5">post-training · dsl · bpmn</text>
   </g>
 
   <!-- end event (thick border) -->
@@ -100,5 +101,5 @@
 
   <!-- closing tag + footer -->
   <text x="56" y="364" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" fill="#5E6C82">&lt;/bpmn:process&gt;</text>
-  <text x="1224" y="364" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#5E6C82">fortaleza, br · sr. ai engineer @ vertere ai · comp. eng @ unifor</text>
+  <text x="1224" y="364" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" fill="#5E6C82">fortaleza, br · sr. ai engineer @ vertere ai · comp. eng @ unifor</text>
 </svg>

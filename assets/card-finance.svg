@@ -1,27 +1,49 @@
 <svg viewBox="0 0 640 200" width="640" height="200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="multiagent-finance — multi-agent LLM debate for portfolio analysis">
   <title>multiagent-finance</title>
-  <rect x="1" y="1" width="638" height="198" rx="16" fill="#0A0F1C" stroke="#1C2637" stroke-width="1.5"/>
+  <defs>
+    <pattern id="dotgrid-finance" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.2" fill="#223046"/>
+    </pattern>
+    <radialGradient id="glow-finance" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF6A3D" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#FF6A3D" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame-finance"><rect x="1" y="1" width="638" height="198" rx="16"/></clipPath>
+  </defs>
 
-  <!-- BPMN parallel gateway glyph -->
+  <!-- frame -->
+  <rect x="1" y="1" width="638" height="198" rx="16" fill="#0A0F1C"/>
+  <g clip-path="url(#frame-finance)">
+    <rect x="1" y="1" width="638" height="198" fill="url(#dotgrid-finance)"/>
+    <ellipse cx="84" cy="100" rx="130" ry="100" fill="url(#glow-finance)"/>
+  </g>
+  <rect x="1" y="1" width="638" height="198" rx="16" fill="none" stroke="#26334A" stroke-width="2"/>
+
+  <!-- element type -->
+  <text x="604" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#5E6C82">bpmn:parallelGateway</text>
+
+  <!-- BPMN glyph -->
   <rect x="36" y="52" width="96" height="96" rx="14" fill="#101828" stroke="#3A4A63" stroke-width="1.5"/>
-  <g fill="none" stroke="#FF6A3D" stroke-width="2">
+  <g fill="none" stroke="#FF6A3D" stroke-width="2" stroke-linejoin="round">
     <polygon points="84,72 112,100 84,128 56,100"/>
     <line x1="84" y1="89" x2="84" y2="111"/>
     <line x1="73" y1="100" x2="95" y2="100"/>
   </g>
 
-  <text x="164" y="78" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#EDF2F9">multiagent-finance</text>
-  <g font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#93A1B5">
-    <text x="164" y="106">Multi-agent LLM debate for portfolio analysis, </text>
-    <text x="164" y="126">agents argue, critique, and converge.</text>
+  <!-- copy -->
+  <text x="164" y="64" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#EDF2F9">multiagent-finance</text>
+  <g font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A1B5">
+    <text x="164" y="92">Multi-agent LLM debate for portfolio analysis:</text>
+    <text x="164" y="113">agents argue, critique, and converge.</text>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12">
-    <rect x="164" y="148" width="128" height="26" rx="13" fill="#0D1523" stroke="#2A374B"/>
-    <text x="228" y="165" text-anchor="middle" fill="#FF6A3D">research paper</text>
-    <rect x="300" y="148" width="106" height="26" rx="13" fill="#0D1523" stroke="#2A374B"/>
-    <text x="353" y="165" text-anchor="middle" fill="#93A1B5">multi-agent</text>
-    <rect x="414" y="148" width="140" height="26" rx="13" fill="#0D1523" stroke="#2A374B"/>
-    <text x="484" y="165" text-anchor="middle" fill="#93A1B5">cost accounting</text>
+  <!-- tags -->
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5">
+    <rect x="164" y="129" width="132" height="26" rx="13" fill="#0D1523" stroke="#FF6A3D" stroke-opacity="0.45"/>
+    <text x="230" y="146" text-anchor="middle" fill="#FF6A3D">research paper</text>
+    <rect x="304" y="129" width="108" height="26" rx="13" fill="#0D1523" stroke="#2A374B"/>
+    <text x="358" y="146" text-anchor="middle" fill="#93A1B5">multi-agent</text>
+    <rect x="420" y="129" width="138" height="26" rx="13" fill="#0D1523" stroke="#2A374B"/>
+    <text x="489" y="146" text-anchor="middle" fill="#93A1B5">cost accounting</text>
   </g>
 </svg>
