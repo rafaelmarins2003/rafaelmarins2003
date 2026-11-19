@@ -1,0 +1,91 @@
+<svg viewBox="0 0 1280 260" width="1280" height="260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Systems architecture from silicon to production and 2027 roadmap: Inference and low-level CUDA, C++, Rust, FPGA/VHDL, STM32; Production AI and Data including 750K-vector hybrid RAG in Qdrant with BGE-M3 and BM25, Neo4j GraphRAG, Pydantic AI, NL2SQL, Airflow, Airbyte, dbt, ClickHouse, and Qwen2.5 SFT; 2027 Roadmap covering B.Sc. thesis defense, technical write-ups, llama.cpp contributions, CUDA/PMPP, and relocation to Portugal.">
+  <title>Silicon-to-Production Stack &amp; Roadmap 2027</title>
+  <desc>Three-column architecture matrix covering low-level inference and hardware, production AI and analytical data systems, and the 2027 ML systems roadmap.</desc>
+  <defs>
+    <pattern id="wafer-mat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#1A2638"/>
+    </pattern>
+    <clipPath id="clip-mat"><rect x="1" y="1" width="1278" height="258" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .pulse-dot { animation:pd 2.2s ease-in-out infinite; }
+    @keyframes pd { 0%,100%{opacity:1;} 50%{opacity:0.35;} }
+    @media (prefers-reduced-motion: reduce) { .pulse-dot { animation:none; } }
+  </style>
+
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="1278" height="258" rx="18" fill="#080B10"/>
+  <g clip-path="url(#clip-mat)">
+    <rect x="1" y="1" width="1278" height="258" fill="url(#wafer-mat)"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="258" rx="18" fill="none" stroke="#223044" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="36" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13"><tspan fill="#38BDF8" font-weight="700">// STACK &amp; TRAJECTORY</tspan><tspan fill="#5C6F88">  ·  silicon-to-production systems</tspan></text>
+  <text x="1240" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#5C6F88">SHIPPED IN PROD · MEASURED IN LAB</text>
+
+  <!-- COLUMN 1: Inference & Silicon (x=36..424, w=388) -->
+  <rect x="36" y="54" width="388" height="186" rx="12" fill="#0D121A" stroke="#243449" stroke-width="1.2"/>
+  <rect x="50" y="54" width="360" height="2.5" rx="1.25" fill="#22E58B" opacity="0.9"/>
+  <text x="54" y="82" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#22E58B" letter-spacing="0.5">01 // INFERENCE &amp; SILICON</text>
+  <line x1="54" y1="94" x2="406" y2="94" stroke="#182436" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E829D">
+    <text x="54" y="119">CORE</text>
+    <text x="54" y="151">INFER</text>
+    <text x="54" y="183">TRAIN</text>
+    <text x="54" y="215">HW / RT</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCE6F3">
+    <text x="122" y="119">CUDA · C++ · Rust · Python</text>
+    <text x="122" y="151">llama.cpp · quantization · decoding</text>
+    <text x="122" y="183">PyTorch · SFT · model distillation</text>
+    <text x="122" y="215">FPGA / VHDL · STM32 real-time</text>
+  </g>
+
+  <!-- COLUMN 2: Production AI & Data (x=446..834, w=388) -->
+  <rect x="446" y="54" width="388" height="186" rx="12" fill="#0D121A" stroke="#243449" stroke-width="1.2"/>
+  <rect x="460" y="54" width="360" height="2.5" rx="1.25" fill="#38BDF8" opacity="0.9"/>
+  <text x="464" y="82" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8" letter-spacing="0.5">02 // PRODUCTION AI &amp; DATA</text>
+  <line x1="464" y1="94" x2="816" y2="94" stroke="#182436" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E829D">
+    <text x="464" y="119">RAG</text>
+    <text x="464" y="151">AGENTS</text>
+    <text x="464" y="183">DATA</text>
+    <text x="464" y="215">SFT</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCE6F3">
+    <text x="532" y="119">Qdrant (~750K vecs) · BGE-M3 + BM25</text>
+    <text x="532" y="151">Neo4j GraphRAG · Pydantic AI · NL2SQL</text>
+    <text x="532" y="183">Airflow · Airbyte · dbt → ClickHouse</text>
+    <text x="532" y="215">Task-specific Qwen2.5 query rewrites</text>
+  </g>
+
+  <!-- COLUMN 3: Roadmap 2027 (x=856..1244, w=388) -->
+  <rect x="856" y="54" width="388" height="186" rx="12" fill="#0D121A" stroke="#243449" stroke-width="1.2"/>
+  <rect x="870" y="54" width="360" height="2.5" rx="1.25" fill="#F59E0B" opacity="0.9"/>
+  <text x="874" y="82" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#F59E0B" letter-spacing="0.5">03 // PORTFOLIO ROADMAP '27</text>
+  <line x1="874" y1="94" x2="1226" y2="94" stroke="#182436" stroke-width="1"/>
+
+  <!-- Timeline rail -->
+  <line x1="880" y1="115" x2="880" y2="211" stroke="#25354B" stroke-width="1.5"/>
+  <circle class="pulse-dot" cx="880" cy="115" r="4" fill="#22E58B"/>
+  <circle cx="880" cy="147" r="3.5" fill="#0D121A" stroke="#F59E0B" stroke-width="1.6"/>
+  <circle cx="880" cy="179" r="3.5" fill="#0D121A" stroke="#38BDF8" stroke-width="1.6"/>
+  <circle cx="880" cy="211" r="3.5" fill="#0D121A" stroke="#A78BFA" stroke-width="1.6"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">
+    <text x="894" y="119" fill="#22E58B">NOV '26</text>
+    <text x="894" y="151" fill="#F59E0B">DEC '26</text>
+    <text x="894" y="183" fill="#38BDF8">Q1 '27</text>
+    <text x="894" y="215" fill="#A78BFA">2027</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCE6F3">
+    <text x="958" y="119">Defend B.Sc. thesis (BPMN-DSL)</text>
+    <text x="958" y="151">Thesis &amp; jump-forward write-ups</text>
+    <text x="958" y="183">llama.cpp PRs · CUDA/PMPP · ML math</text>
+    <text x="958" y="215">Relocate to PT · M.Sc. &amp; inference</text>
+  </g>
+</svg>

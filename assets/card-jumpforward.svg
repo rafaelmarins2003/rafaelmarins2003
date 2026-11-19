@@ -1,0 +1,71 @@
+<svg viewBox="0 0 632 220" width="632" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="grammar-jump-forward — grammar-guided jump-forward decoding for llama.cpp reaching 1.358x against a preregistered 1.40x target">
+  <title>grammar-jump-forward</title>
+  <defs>
+    <pattern id="wafer-c3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#1A2638"/>
+    </pattern>
+    <radialGradient id="glow-c3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-c3"><rect x="1" y="1" width="630" height="218" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .jump { stroke:#38BDF8; stroke-width:2.2; fill:none; stroke-dasharray:5 9; stroke-linecap:round; animation:jflow 1.5s linear infinite; }
+    @keyframes jflow { to { stroke-dashoffset:-28; } }
+    @media (prefers-reduced-motion: reduce) { .jump { animation:none; } }
+  </style>
+
+  <!-- Frame -->
+  <rect x="1" y="1" width="630" height="218" rx="16" fill="#080B10"/>
+  <g clip-path="url(#clip-c3)">
+    <rect x="1" y="1" width="630" height="218" fill="url(#wafer-c3)"/>
+    <ellipse cx="82" cy="108" rx="120" ry="96" fill="url(#glow-c3)"/>
+  </g>
+  <rect x="1" y="1" width="630" height="218" rx="16" fill="none" stroke="#223044" stroke-width="1.5"/>
+  <rect x="1" y="28" width="3" height="44" rx="1.5" fill="#38BDF8"/>
+
+  <!-- Top-right module label -->
+  <text x="602" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="0.6">MOD_03 // CONSTRAINED DECODING</text>
+
+  <!-- Left schematic box: Jump-forward token skip arc -->
+  <rect x="28" y="54" width="108" height="108" rx="14" fill="#0D121A" stroke="#26364D" stroke-width="1.3"/>
+  <!-- Baseline token-by-token line -->
+  <line x1="46" y1="126" x2="118" y2="126" stroke="#26364D" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Base & animated jump-forward arc -->
+  <path d="M46,118 Q82,66 116,114" fill="none" stroke="#1E3A54" stroke-width="2.2"/>
+  <path class="jump" d="M46,118 Q82,66 116,114"/>
+  <polygon points="118,118 111,111 119,109" fill="#38BDF8"/>
+  <!-- Label above arc -->
+  <text x="82" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">SKIP</text>
+  <!-- Token nodes: t0 (active), t1 & t2 (skipped forced tokens), t3 (landing) -->
+  <circle cx="46" cy="126" r="6" fill="#0B2233" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="70" cy="126" r="4.5" fill="#121924" stroke="#3B4F6B" stroke-width="1.4" stroke-dasharray="2 2"/>
+  <circle cx="94" cy="126" r="4.5" fill="#121924" stroke="#3B4F6B" stroke-width="1.4" stroke-dasharray="2 2"/>
+  <circle cx="118" cy="126" r="6" fill="#0B2233" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="118" cy="126" r="2.2" fill="#38BDF8"/>
+
+  <!-- Copy -->
+  <text x="158" y="68" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#F0F6FC">grammar-jump-forward</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#9FB0C7">
+    <text x="158" y="97">Grammar-guided jump-forward decoding for llama.cpp.</text>
+    <text x="158" y="119">Measured 1.358× speedup vs. 1.40× preregistered target.</text>
+  </g>
+
+  <!-- Tags -->
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12">
+    <rect x="158" y="138" width="52" height="27" rx="8" fill="#121924" stroke="#26364D"/>
+    <text x="184" y="156" text-anchor="middle" fill="#D4E0EE">C++</text>
+
+    <rect x="218" y="138" width="94" height="27" rx="8" fill="#0B2233" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="265" y="156" text-anchor="middle" font-weight="700" fill="#38BDF8">llama.cpp</text>
+
+    <rect x="320" y="138" width="124" height="27" rx="8" fill="#291E08" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="382" y="156" text-anchor="middle" font-weight="700" fill="#F59E0B">1.358× / 1.40×</text>
+  </g>
+
+  <!-- Footer meta -->
+  <line x1="28" y1="184" x2="604" y2="184" stroke="#162131" stroke-width="1"/>
+  <text x="28" y="203" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#5C6F88">Preregistered study · technical write-up queued Dec '26</text>
+  <text x="604" y="203" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#38BDF8">repo →</text>
+</svg>

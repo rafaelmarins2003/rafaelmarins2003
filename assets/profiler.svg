@@ -1,0 +1,120 @@
+<svg viewBox="0 0 1280 296" width="1280" height="296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Empirical telemetry and benchmarks: semantic-compression-tcc achieves 91% token reduction, 100% XSD validity on 1,021 samples, and 99.4% exact topological equivalence with a Rust transpiler; grammar-jump-forward for llama.cpp measured 1.358x against a preregistered 1.40x target; active dual-GPU quantization of Qwen3.8-27B on RTX 2080 Ti and RTX 3060.">
+  <title>Empirical Telemetry &amp; Inference Bench Profiler</title>
+  <desc>Two measured benchmark tracks for semantic-compression-tcc and grammar-jump-forward, plus an active local GPU quantization bench strip.</desc>
+  <defs>
+    <pattern id="wafer-prof" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#1A2638"/>
+    </pattern>
+    <linearGradient id="bar-cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0369A1"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="bar-emerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#22E58B"/>
+    </linearGradient>
+    <clipPath id="clip-prof">
+      <rect x="1" y="1" width="1278" height="294" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .scan { animation:scanpulse 2.6s ease-in-out infinite; }
+    @keyframes scanpulse { 0%,100%{opacity:0.45;} 50%{opacity:1;} }
+    @media (prefers-reduced-motion: reduce) { .scan { animation:none; } }
+  </style>
+
+  <!-- Outer frame -->
+  <rect x="1" y="1" width="1278" height="294" rx="18" fill="#080B10"/>
+  <g clip-path="url(#clip-prof)">
+    <rect x="1" y="1" width="1278" height="294" fill="url(#wafer-prof)"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="294" rx="18" fill="none" stroke="#223044" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="36" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13"><tspan fill="#22E58B" font-weight="700">// EMPIRICAL TELEMETRY</tspan><tspan fill="#5C6F88">  ·  measured results, preregistered thresholds</tspan></text>
+  <text x="1240" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#5C6F88">BENCH_TRACE :: 2026.11</text>
+
+  <!-- LEFT PANE: Semantic Compression Thesis -->
+  <rect x="36" y="52" width="636" height="158" rx="12" fill="#0D121A" stroke="#243449" stroke-width="1.2"/>
+  <text x="56" y="79" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F0F6FC">01 // SEMANTIC COMPRESSION (B.SC. THESIS)</text>
+  <rect x="554" y="63" width="98" height="22" rx="6" fill="#0A261B" stroke="#22E58B" stroke-opacity="0.5"/>
+  <text x="603" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#22E58B">RUST + SFT</text>
+
+  <!-- Token comparison bars -->
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+    <text x="56" y="108" font-size="12" fill="#7D91AA">Raw BPMN XML</text>
+    <rect x="180" y="96" width="396" height="15" rx="4" fill="#1B2638"/>
+    <text x="588" y="108" font-size="12" fill="#7D91AA">100%</text>
+
+    <text x="56" y="135" font-size="12" font-weight="700" fill="#F0F6FC">BPMN-DSL</text>
+    <rect x="180" y="123" width="396" height="15" rx="4" fill="#121A26" stroke="#1E2C40" stroke-width="1"/>
+    <rect x="180" y="123" width="36" height="15" rx="4" fill="url(#bar-emerald)"/>
+    <rect class="scan" x="213" y="123" width="3" height="15" rx="1.5" fill="#A7F3D0"/>
+    <text x="232" y="134.5" font-size="12" font-weight="700" fill="#22E58B">−91% tokens vs. raw XML</text>
+    <text x="588" y="135" font-size="12" font-weight="700" fill="#22E58B">~9%</text>
+  </g>
+
+  <!-- Empirical scoreboard chips -->
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+    <rect x="56" y="153" width="188" height="42" rx="8" fill="#121924" stroke="#223146"/>
+    <text x="70" y="171" font-size="13" font-weight="700" fill="#22E58B">100% XSD valid</text>
+    <text x="70" y="187" font-size="11" fill="#8B949E">across 1,021 samples</text>
+
+    <rect x="254" y="153" width="196" height="42" rx="8" fill="#121924" stroke="#223146"/>
+    <text x="268" y="171" font-size="13" font-weight="700" fill="#38BDF8">99.4% exact topo</text>
+    <text x="268" y="187" font-size="11" fill="#8B949E">topological equivalence</text>
+
+    <rect x="460" y="153" width="192" height="42" rx="8" fill="#121924" stroke="#223146"/>
+    <text x="474" y="171" font-size="13" font-weight="700" fill="#F0F6FC">Rust transpiler</text>
+    <text x="474" y="187" font-size="11" fill="#8B949E">deterministic compiler</text>
+  </g>
+
+  <!-- RIGHT PANE: grammar-jump-forward for llama.cpp -->
+  <rect x="688" y="52" width="556" height="158" rx="12" fill="#0D121A" stroke="#243449" stroke-width="1.2"/>
+  <text x="708" y="79" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F0F6FC">02 // CONSTRAINED DECODING (LLAMA.CPP)</text>
+  <rect x="1116" y="63" width="108" height="22" rx="6" fill="#291E08" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="1170" y="78" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F59E0B">PREREGISTERED</text>
+
+  <!-- Speedup gauge: 1.00x (x=708) to 1.50x (x=1208), scale = 1000px per 1.0x -->
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+    <text x="1062" y="111" text-anchor="end" font-size="13" font-weight="700" fill="#38BDF8">1.358× measured</text>
+    <text x="1116" y="111" font-size="12" font-weight="700" fill="#F59E0B">1.40× target</text>
+
+    <!-- Track & measured bar (1.358 -> w=358, ends at x=1066) -->
+    <rect x="708" y="120" width="500" height="18" rx="5" fill="#121A26" stroke="#233247" stroke-width="1"/>
+    <rect x="708" y="120" width="358" height="18" rx="5" fill="url(#bar-cyan)"/>
+    <rect class="scan" x="1063" y="120" width="3" height="18" rx="1.5" fill="#E0F2FE"/>
+
+    <!-- Preregistered threshold marker at 1.40x (x=1108) -->
+    <line x1="1108" y1="114" x2="1108" y2="146" stroke="#F59E0B" stroke-width="2" stroke-dasharray="3 3"/>
+
+    <!-- Axis scale labels -->
+    <text x="708" y="159" font-size="11" fill="#5C6F88">1.00× base</text>
+    <text x="908" y="159" text-anchor="middle" font-size="11" fill="#5C6F88">1.20×</text>
+    <text x="1108" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#F59E0B">1.40×</text>
+    <text x="1208" y="159" text-anchor="end" font-size="11" fill="#5C6F88">1.50×</text>
+
+    <!-- Honest conclusion note -->
+    <text x="708" y="189" font-size="12.5" fill="#9FB0C7">grammar-jump-forward · stopped cleanly below 1.40× hypothesis gate</text>
+  </g>
+
+  <!-- BOTTOM STRIP: Local Hardware Bench & Active Experiments -->
+  <rect x="36" y="224" width="1208" height="54" rx="12" fill="#0D121A" stroke="#243449" stroke-width="1.2"/>
+  <line x1="438" y1="234" x2="438" y2="268" stroke="#1E2C40" stroke-width="1"/>
+  <line x1="840" y1="234" x2="840" y2="268" stroke="#1E2C40" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+    <circle cx="58" cy="242" r="3" fill="#F59E0B"/>
+    <text x="68" y="246" font-size="11" font-weight="700" fill="#F59E0B" letter-spacing="0.8">LOCAL GPU BENCH</text>
+    <text x="56" y="266" font-size="13.5" fill="#F0F6FC">RTX 2080 Ti + RTX 3060 · dual-GPU lab</text>
+
+    <circle cx="460" cy="242" r="3" fill="#22E58B"/>
+    <text x="470" y="246" font-size="11" font-weight="700" fill="#22E58B" letter-spacing="0.8">ACTIVE QUANTIZATION</text>
+    <text x="458" y="266" font-size="13.5" fill="#F0F6FC">Runtime-aware quant · Qwen3.8-27B</text>
+
+    <circle cx="862" cy="242" r="3" fill="#A78BFA"/>
+    <text x="872" y="246" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="0.8">KERNELS &amp; RESEARCH</text>
+    <text x="860" y="266" font-size="13.5" fill="#F0F6FC">softmax_kernel (CUDA) · IEEE paper</text>
+  </g>
+</svg>

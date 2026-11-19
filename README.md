@@ -1,33 +1,37 @@
-<div align="center"><sub><code>&lt;bpmn:definitions&gt;</code></sub></div>
+<div align="center"><sub><code>// __global__ void infer(const engineer_t* rafael)</code></sub></div>
 
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Rafael Marins Florenzano — AI & Data Engineer. A BPMN process: start event → Rafael → parallel gateway → AI systems, data platforms, research → end event." />
+  <img src="./assets/hero-die.svg" width="100%" alt="Rafael Marins Florenzano — AI Inference Optimization and ML Systems Engineering. GPU silicon die and streaming multiprocessor warp scheduler schematic." />
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rafaelmarins2003/"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Marins-0A0F1C?style=for-the-badge&logo=linkedin&logoColor=FF6A3D&labelColor=0A0F1C" alt="LinkedIn" /></a>
-  <a href="mailto:rafaelmarins2003@gmail.com"><img src="https://img.shields.io/badge/Email-rafaelmarins2003-0A0F1C?style=for-the-badge&logo=gmail&logoColor=FF6A3D&labelColor=0A0F1C" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-EU%20%2F%20remote%20·%20🇮🇹%20citizen-0A0F1C?style=for-the-badge&labelColor=0A0F1C" alt="Open to EU / remote — Italian citizen" />
+  <a href="https://www.linkedin.com/in/rafaelmarins2003/"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Marins-0D121A?style=for-the-badge&logo=linkedin&logoColor=22E58B&labelColor=080B10" alt="LinkedIn" /></a>
+  <a href="mailto:rafaelmarins2003@gmail.com"><img src="https://img.shields.io/badge/Email-rafaelmarins2003-0D121A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=080B10" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-EU%20%2F%20US%20·%20🇮🇹%20citizen-0D121A?style=for-the-badge&labelColor=080B10" alt="Open to EU / US — Italian citizen" />
 </p>
 
 <p align="center">
-  <sub>LLM systems, data platforms, and automation that keep working after the demo.<br/>
-  Thesis: compiling natural language into processes, because prayer is not a compiler strategy.</sub>
+  <sub>Moving down the stack: from shipping production AI systems to optimizing the kernels, weights, and decoders underneath them.<br/>
+  Measure first, preregister targets, compile determinism into LLM outputs.</sub>
 </p>
 
-<a href="https://github.com/rafaelmarins2003/semantic-compression-tcc">
-  <img src="./assets/pipeline.svg" width="100%" alt="Thesis pipeline: natural language → BPMN-DSL (−90% tokens) → C++ transpiler → XSD-valid BPMN 2.0" />
-</a>
+<div align="center">
+  <img src="./assets/profiler.svg" width="100%" alt="Empirical telemetry: semantic-compression-tcc (−91% tokens, 100% XSD valid across 1,021 samples, 99.4% exact topological equivalence, Rust transpiler + SFT); grammar-jump-forward for llama.cpp (1.358x measured against 1.40x preregistered target); dual-GPU bench (RTX 2080 Ti + RTX 3060) running runtime-aware quantization on Qwen3.8-27B." />
+</div>
 
 <p align="center">
-  <a href="https://github.com/rafaelmarins2003/semantic-compression-tcc"><img src="./assets/card-tcc.svg" width="49%" alt="semantic-compression-tcc — natural language to compact DSL to deterministic, XSD-valid BPMN 2.0. SFT + GRPO. Python, C++, −90% tokens." /></a>
-  <a href="https://github.com/rafaelmarins2003/multiagent-finance"><img src="./assets/card-finance.svg" width="49%" alt="multiagent-finance — multi-agent LLM debate for portfolio analysis: agents argue, critique, and converge. Research paper with cost accounting." /></a>
-  <a href="https://github.com/rafaelmarins2003/bec_detection"><img src="./assets/card-bec.svg" width="49%" alt="bec_detection — LLM detection of Business Email Compromise, mapped to CyBOK knowledge areas. Python, security." /></a>
-  <a href="https://github.com/rafaelmarins2003/vectordb_massivo"><img src="./assets/card-vectordb.svg" width="49%" alt="vectordb_massivo — hybrid dense + sparse retrieval over massive corpora. Python, RAG, hybrid search." /></a>
+  <a href="https://github.com/rafaelmarins2003/semantic-compression-tcc"><img src="./assets/card-tcc.svg" width="49%" alt="semantic-compression-tcc — B.Sc. thesis: natural language to compact BPMN-DSL (−91% tokens) to Rust transpiler, 100% XSD valid on 1,021 samples, 99.4% exact topological equivalence, SFT." /></a>
+  <a href="https://github.com/rafaelmarins2003/softmax_kernel"><img src="./assets/card-softmax.svg" width="49%" alt="softmax_kernel — Custom GPU softmax kernels built from scratch in CUDA and C++, exploring warp reductions and memory-bound execution." /></a>
+  <a href="https://github.com/rafaelmarins2003/grammar-jump-forward"><img src="./assets/card-jumpforward.svg" width="49%" alt="grammar-jump-forward — Grammar-guided jump-forward decoding for llama.cpp, measured 1.358x speedup against a preregistered 1.40x target." /></a>
+  <a href="https://github.com/rafaelmarins2003/multiagent-finance"><img src="./assets/card-research.svg" width="49%" alt="multiagent-finance — Multi-agent LLM debate for portfolio analysis with cost accounting, GIA-PSI research group at UNIFOR, submitted to an IEEE industry conference." /></a>
 </p>
+
+<div align="center">
+  <img src="./assets/systems-matrix.svg" width="100%" alt="Silicon-to-production stack and 2027 roadmap: CUDA, C++, Rust, Python, llama.cpp, quantization, PyTorch, SFT, distillation, FPGA/VHDL, STM32; production hybrid RAG (~750K Qdrant vectors, BGE-M3 + BM25), Neo4j GraphRAG, Pydantic AI, NL2SQL, Airflow, Airbyte, dbt, ClickHouse, Qwen2.5 SFT; 2027 roadmap." />
+</div>
 
 <p align="center">
-  <sub><code>Python</code> · <code>Rust</code> · <code>C++</code> · <code>pydantic-ai</code> · <code>LangGraph</code> · <code>Qdrant</code> · <code>ClickHouse</code> · <code>Airflow</code> · <code>dbt</code> · <code>PostgreSQL</code> · <code>Docker</code> · <code>AWS</code> · <code>GCP</code></sub>
+  <sub>More on GitHub: <a href="https://github.com/rafaelmarins2003/vectordb_massivo"><code>vectordb_massivo</code></a> (hybrid dense + sparse retrieval) · <a href="https://github.com/rafaelmarins2003/bec_detection"><code>bec_detection</code></a> (LLM security mapped to CyBOK)</sub>
 </p>
 
-<div align="center"><sub><code>&lt;/bpmn:definitions&gt;</code></sub></div>
+<div align="center"><sub><code>cudaDeviceSynchronize();</code></sub></div>
