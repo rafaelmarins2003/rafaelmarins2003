@@ -1,0 +1,94 @@
+<svg viewBox="0 0 1280 220" width="1280" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2027 engineering trajectory moving down the inference stack: Stage 01 Ship Research (active: B.Eng. thesis paper submission and grammar-jump-forward negative-result write-up), Stage 02 CUDA Kernels (in progress: bandwidth baselines, harness, reduction, online softmax, fused RMSNorm, Nsight Compute on RTX 2080 Ti and 3060), Stage 03 GGUF and llama.cpp (Q2-Q3 2027: C++ mmap GGUF reader, Q8_0 dp4a and Q4_0 GEMV, upstream PRs), Stage 04 Serving and Quant (late 2027: fine-tune to quantize tradeoffs and heterogeneous dual-GPU serving).">
+  <title>2027 Focus — Moving Down the Inference Stack</title>
+  <desc>Four-stage horizontal progression pipeline detailing active and planned 2027 systems, CUDA, llama.cpp, and quantization work.</desc>
+  <defs>
+    <pattern id="grid-rm" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#182233"/>
+    </pattern>
+    <clipPath id="clip-rm"><rect x="1" y="1" width="1278" height="218" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .rm-f1 { stroke:#34D399; stroke-width:2; fill:none; stroke-dasharray:4 10; stroke-linecap:round; animation:rf 1.8s linear infinite; }
+    .rm-f2 { stroke:#38BDF8; stroke-width:2; fill:none; stroke-dasharray:4 10; stroke-linecap:round; animation:rf 1.8s linear infinite; animation-delay:0.25s; }
+    .rm-f3 { stroke:#F59E0B; stroke-width:2; fill:none; stroke-dasharray:4 10; stroke-linecap:round; animation:rf 1.8s linear infinite; animation-delay:0.5s; }
+    @keyframes rf { to { stroke-dashoffset:-28; } }
+    @media (prefers-reduced-motion: reduce) { .rm-f1, .rm-f2, .rm-f3 { animation:none; } }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1278" height="218" rx="18" fill="#090D14"/>
+  <g clip-path="url(#clip-rm)">
+    <rect x="1" y="1" width="1278" height="218" fill="url(#grid-rm)"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="218" rx="18" fill="none" stroke="#1E2B3E" stroke-width="1.5"/>
+
+  <!-- Section Header -->
+  <text x="36" y="36" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5"><tspan fill="#F59E0B" font-weight="700">2027 FOCUS</tspan><tspan fill="#64748B">  ·  </tspan><tspan fill="#8B9EB7">moving down the inference stack</tspan></text>
+  <text x="1244" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">HAND-WRITTEN · PROFILER-DRIVEN · 2080 Ti + 3060</text>
+
+  <!-- Connectors matching exact 4-column grid: 36..312, 346..622, 656..932, 966..1244 -->
+  <g stroke="#24344C" stroke-width="2" fill="none">
+    <path d="M312,128 H340"/>
+    <path d="M622,128 H650"/>
+    <path d="M932,128 H960"/>
+  </g>
+  <path class="rm-f1" d="M312,128 H340"/>
+  <path class="rm-f2" d="M622,128 H650"/>
+  <path class="rm-f3" d="M932,128 H960"/>
+  <polygon points="344,128 336,123 336,133" fill="#34D399"/>
+  <polygon points="654,128 646,123 646,133" fill="#38BDF8"/>
+  <polygon points="964,128 956,123 956,133" fill="#F59E0B"/>
+
+  <!-- STAGE 01: SHIP RESEARCH -->
+  <rect x="36" y="56" width="276" height="142" rx="12" fill="#0E1420" stroke="#223147" stroke-width="1.3"/>
+  <rect x="52" y="56" width="244" height="2.5" rx="1.25" fill="#34D399"/>
+  <text x="54" y="83" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9">01 · SHIP RESEARCH</text>
+  <rect x="234" y="68" width="60" height="20" rx="5" fill="#0B261C" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="264" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#34D399">ACTIVE</text>
+  <line x1="54" y1="95" x2="294" y2="95" stroke="#192436" stroke-width="1"/>
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="54" y="121">· Thesis → peer-reviewed paper</text>
+    <text x="54" y="148">· Jump-forward negative write-up</text>
+    <text x="54" y="175">· Reproducible artifacts &amp; evals</text>
+  </g>
+
+  <!-- STAGE 02: CUDA KERNELS -->
+  <rect x="346" y="56" width="276" height="142" rx="12" fill="#0E1420" stroke="#223147" stroke-width="1.3"/>
+  <rect x="362" y="56" width="244" height="2.5" rx="1.25" fill="#38BDF8"/>
+  <text x="364" y="83" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9">02 · CUDA KERNELS</text>
+  <rect x="530" y="68" width="74" height="20" rx="5" fill="#0B2233" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="567" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#38BDF8">STARTING</text>
+  <line x1="364" y1="95" x2="604" y2="95" stroke="#192436" stroke-width="1"/>
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="364" y="121">· Bandwidth probe &amp; CLI harness</text>
+    <text x="364" y="148">· Reduction · online softmax</text>
+    <text x="364" y="175">· Fused RMSNorm · Nsight (ncu)</text>
+  </g>
+
+  <!-- STAGE 03: GGUF & LLAMA.CPP -->
+  <rect x="656" y="56" width="276" height="142" rx="12" fill="#0E1420" stroke="#223147" stroke-width="1.3"/>
+  <rect x="672" y="56" width="244" height="2.5" rx="1.25" fill="#F59E0B"/>
+  <text x="674" y="83" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9">03 · GGUF &amp; LLAMA</text>
+  <rect x="850" y="68" width="64" height="20" rx="5" fill="#2A1F0A" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="882" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#F59E0B">MID '27</text>
+  <line x1="674" y1="95" x2="914" y2="95" stroke="#192436" stroke-width="1"/>
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="674" y="121">· C++ mmap GGUF reader</text>
+    <text x="674" y="148">· Q8_0 (dp4a) &amp; Q4_0 GEMV</text>
+    <text x="674" y="175">· Upstream llama.cpp PRs</text>
+  </g>
+
+  <!-- STAGE 04: SERVING & QUANT -->
+  <rect x="966" y="56" width="278" height="142" rx="12" fill="#0E1420" stroke="#223147" stroke-width="1.3"/>
+  <rect x="982" y="56" width="246" height="2.5" rx="1.25" fill="#A78BFA"/>
+  <text x="984" y="83" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F1F5F9">04 · SERVING / QUANT</text>
+  <rect x="1158" y="68" width="68" height="20" rx="5" fill="#1E1633" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <text x="1192" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#A78BFA">LATE '27</text>
+  <line x1="984" y1="95" x2="1226" y2="95" stroke="#192436" stroke-width="1"/>
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="984" y="121">· Fine-tune → quantize → eval</text>
+    <text x="984" y="148">· Mismatched dual-GPU splits</text>
+    <text x="984" y="175">· TTFT · TPOT · quality curves</text>
+  </g>
+</svg>

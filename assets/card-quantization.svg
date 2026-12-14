@@ -1,0 +1,109 @@
+<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quantization-ptbr — 1M-passage Brazilian Portuguese vector index compression benchmark in Qdrant with Rian Maia. Diagnosed binary collapse (nDCG@10 from 0.4655 to 0.0773 due to 323 of 768 sign-degenerate dimensions) and proved compression increased provisioned RAM under always_ram: true.">
+  <title>quantization-ptbr — Vector Compression Benchmark</title>
+  <desc>Project card with vector sign-degeneracy schematic and nDCG@10 comparison bars showing binary quantization collapse and memory overhead under always_ram.</desc>
+  <defs>
+    <pattern id="grid-qpt" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#182233"/>
+    </pattern>
+    <linearGradient id="qpt-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <clipPath id="clip-qpt"><rect x="1" y="1" width="630" height="242" rx="16"/></clipPath>
+  </defs>
+
+  <style>
+    .q-pulse { animation:qp 2.6s ease-in-out infinite; }
+    @keyframes qp { 0%,100%{opacity:0.45;} 50%{opacity:1;} }
+    @media (prefers-reduced-motion: reduce) { .q-pulse { animation:none; } }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="630" height="242" rx="16" fill="#090D14"/>
+  <g clip-path="url(#clip-qpt)">
+    <rect x="1" y="1" width="630" height="242" fill="url(#grid-qpt)"/>
+  </g>
+  <rect x="1" y="1" width="630" height="242" rx="16" fill="none" stroke="#1E2B3E" stroke-width="1.5"/>
+  <rect x="1" y="24" width="3.5" height="48" rx="1.75" fill="#A78BFA"/>
+
+  <!-- Top Header -->
+  <text x="26" y="40" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19.5" font-weight="700" fill="#F1F5F9">quantization-ptbr</text>
+  <rect x="448" y="22" width="160" height="24" rx="6" fill="#1E1633" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <text x="528" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#A78BFA">1M PT-BR BENCHMARK</text>
+
+  <!-- Left Visual Schematic: 768-dim Sign-Degeneracy Bit Matrix (x=26..144, y=60..186) -->
+  <rect x="26" y="60" width="118" height="126" rx="12" fill="#0E1420" stroke="#223147" stroke-width="1.2"/>
+  <text x="85" y="79" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#64748B">768-DIM SIGNS</text>
+
+  <!-- 6x4 cell grid representing 58% alive (violet) vs 42% sign-degenerate (amber/dim) -->
+  <g>
+    <!-- Row 1 -->
+    <rect x="39" y="88" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.85"/>
+    <rect x="55" y="88" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.7"/>
+    <rect x="71" y="88" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="87" y="88" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.9"/>
+    <rect x="103" y="88" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="119" y="88" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.75"/>
+    <!-- Row 2 -->
+    <rect x="39" y="104" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="55" y="104" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.85"/>
+    <rect x="71" y="104" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.75"/>
+    <rect x="87" y="104" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="103" y="104" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.9"/>
+    <rect x="119" y="104" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <!-- Row 3 -->
+    <rect x="39" y="120" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.8"/>
+    <rect x="55" y="120" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="71" y="120" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="87" y="120" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.85"/>
+    <rect x="103" y="120" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.75"/>
+    <rect x="119" y="120" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <!-- Row 4 -->
+    <rect x="39" y="136" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="55" y="136" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.9"/>
+    <rect x="71" y="136" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.8"/>
+    <rect x="87" y="136" width="12" height="12" rx="2.5" fill="#F59E0B" opacity="0.35" class="q-pulse"/>
+    <rect x="103" y="136" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.85"/>
+    <rect x="119" y="136" width="12" height="12" rx="2.5" fill="#A78BFA" opacity="0.7"/>
+  </g>
+
+  <text x="85" y="168" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F59E0B">323 / 768</text>
+  <text x="85" y="180" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" fill="#64748B">degenerate</text>
+
+  <!-- Right Copy & nDCG Bars (x=162..606) -->
+  <text x="162" y="75" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Qdrant float32 / int8 / binary retrieval study on Quati (w/ Rian Maia).</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+    <!-- Bar 1: float32 baseline (0.4655 => w=320 of 360) -->
+    <text x="162" y="102" font-size="11.5" fill="#D5E0EE">float32</text>
+    <rect x="226" y="90" width="320" height="14" rx="4" fill="url(#qpt-bar)"/>
+    <text x="556" y="102" font-size="11.5" font-weight="700" fill="#A78BFA">0.4655</text>
+
+    <!-- Bar 2: binary collapse (0.0773 => 0.0773/0.4655 * 320 = 53px) -->
+    <text x="162" y="125" font-size="11.5" fill="#94A3B8">binary</text>
+    <rect x="226" y="113" width="320" height="14" rx="4" fill="#0E1420" stroke="#223147"/>
+    <rect x="226" y="113" width="53" height="14" rx="4" fill="#F59E0B"/>
+    <text x="288" y="124" font-size="11" font-weight="700" fill="#F59E0B">0.0773 nDCG@10 (42.3% bit budget)</text>
+
+    <!-- Key memory counter-intuitive finding -->
+    <text x="162" y="148" font-size="11" fill="#8B9EB7">always_ram: true → compression increased provisioned RAM vs fp32</text>
+
+    <!-- Tags -->
+    <rect x="162" y="160" width="70" height="25" rx="6" fill="#1E1633" stroke="#A78BFA" stroke-opacity="0.45"/>
+    <text x="197" y="177" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A78BFA">Qdrant</text>
+
+    <rect x="240" y="160" width="66" height="25" rx="6" fill="#131B2A" stroke="#233248"/>
+    <text x="273" y="177" text-anchor="middle" font-size="11.5" fill="#D5E0EE">Python</text>
+
+    <rect x="314" y="160" width="90" height="25" rx="6" fill="#131B2A" stroke="#233248"/>
+    <text x="359" y="177" text-anchor="middle" font-size="11.5" fill="#D5E0EE">Quati · 1M</text>
+
+    <rect x="412" y="160" width="122" height="25" rx="6" fill="#2A1F0A" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="473" y="177" text-anchor="middle" font-size="11.5" font-weight="700" fill="#F59E0B">Pareto: fp32</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="26" y1="204" x2="606" y2="204" stroke="#182334" stroke-width="1"/>
+  <text x="26" y="226" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">int8 null · binary collapse · hashed manifests &amp; memory contract</text>
+  <text x="606" y="226" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">repo →</text>
+</svg>
