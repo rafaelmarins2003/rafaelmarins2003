@@ -1,37 +1,59 @@
-<div align="center"><sub><code>// __global__ void infer(const engineer_t* rafael)</code></sub></div>
+# Rafael Marins Florenzano
 
-<div align="center">
-  <img src="./assets/hero-die.svg" width="100%" alt="Rafael Marins Florenzano — AI Inference Optimization and ML Systems Engineering. GPU silicon die and streaming multiprocessor warp scheduler schematic." />
-</div>
+**AI Systems Engineer · Small-Model Specialization, Inference & Evaluation**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rafaelmarins2003/"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Marins-0D121A?style=for-the-badge&logo=linkedin&logoColor=22E58B&labelColor=080B10" alt="LinkedIn" /></a>
-  <a href="mailto:rafaelmarins2003@gmail.com"><img src="https://img.shields.io/badge/Email-rafaelmarins2003-0D121A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=080B10" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-EU%20%2F%20US%20·%20🇮🇹%20citizen-0D121A?style=for-the-badge&labelColor=080B10" alt="Open to EU / US — Italian citizen" />
-</p>
+Fortaleza, Brazil *(relocating to Portugal in 2027)* · Brazilian & Italian (EU) citizen · [LinkedIn](https://www.linkedin.com/in/rafaelmarins2003/) · [Email](mailto:rafaelmarins2003@gmail.com)
 
-<p align="center">
-  <sub>Moving down the stack: from shipping production AI systems to optimizing the kernels, weights, and decoders underneath them.<br/>
-  Measure first, preregister targets, compile determinism into LLM outputs.</sub>
-</p>
+---
 
-<div align="center">
-  <img src="./assets/profiler.svg" width="100%" alt="Empirical telemetry: semantic-compression-tcc (−91% tokens, 100% XSD valid across 1,021 samples, 99.4% exact topological equivalence, Rust transpiler + SFT); grammar-jump-forward for llama.cpp (1.358x measured against 1.40x preregistered target); dual-GPU bench (RTX 2080 Ti + RTX 3060) running runtime-aware quantization on Qwen3.8-27B." />
-</div>
+I build production AI and data systems end to end: ingestion, governed semantic layers, hybrid retrieval, multi-tenant backends, small-model distillation, and local inference. I evaluate engineering tradeoffs with preregistered protocols and report negative results as measured.
 
-<p align="center">
-  <a href="https://github.com/rafaelmarins2003/semantic-compression-tcc"><img src="./assets/card-tcc.svg" width="49%" alt="semantic-compression-tcc — B.Sc. thesis: natural language to compact BPMN-DSL (−91% tokens) to Rust transpiler, 100% XSD valid on 1,021 samples, 99.4% exact topological equivalence, SFT." /></a>
-  <a href="https://github.com/rafaelmarins2003/softmax_kernel"><img src="./assets/card-softmax.svg" width="49%" alt="softmax_kernel — Custom GPU softmax kernels built from scratch in CUDA and C++, exploring warp reductions and memory-bound execution." /></a>
-  <a href="https://github.com/rafaelmarins2003/grammar-jump-forward"><img src="./assets/card-jumpforward.svg" width="49%" alt="grammar-jump-forward — Grammar-guided jump-forward decoding for llama.cpp, measured 1.358x speedup against a preregistered 1.40x target." /></a>
-  <a href="https://github.com/rafaelmarins2003/multiagent-finance"><img src="./assets/card-research.svg" width="49%" alt="multiagent-finance — Multi-agent LLM debate for portfolio analysis with cost accounting, GIA-PSI research group at UNIFOR, submitted to an IEEE industry conference." /></a>
-</p>
+The through-line: turning raw data into systems people trust enough to use daily.
 
-<div align="center">
-  <img src="./assets/systems-matrix.svg" width="100%" alt="Silicon-to-production stack and 2027 roadmap: CUDA, C++, Rust, Python, llama.cpp, quantization, PyTorch, SFT, distillation, FPGA/VHDL, STM32; production hybrid RAG (~750K Qdrant vectors, BGE-M3 + BM25), Neo4j GraphRAG, Pydantic AI, NL2SQL, Airflow, Airbyte, dbt, ClickHouse, Qwen2.5 SFT; 2027 roadmap." />
-</div>
+---
 
-<p align="center">
-  <sub>More on GitHub: <a href="https://github.com/rafaelmarins2003/vectordb_massivo"><code>vectordb_massivo</code></a> (hybrid dense + sparse retrieval) · <a href="https://github.com/rafaelmarins2003/bec_detection"><code>bec_detection</code></a> (LLM security mapped to CyBOK)</sub>
-</p>
+## Selected Public Work
 
-<div align="center"><sub><code>cudaDeviceSynchronize();</code></sub></div>
+### [semantic-compression-tcc](https://github.com/rafaelmarins2003/semantic-compression-tcc) · B.Eng. Thesis *(paper in preparation)*
+Evaluated whether generating a compact BPMN 2.0 DSL expanded by a deterministic transpiler (**1,021 / 1,021** valid against the official XSD, **81% fewer output tokens** than raw XML) outperforms direct XML generation from frontier models.
+- **Setup:** Two-stage distilled training pairs filtered by exact process reconstruction (768/772), split by source document, and checked for 8-gram leakage; QLoRA (`NF4`, `r=16`) fine-tune of `Qwen2.5-Coder-7B` in 61 min on a rented A40 (**$0.47**). Evaluated across 7 preregistered arms (46 processes × 3 runs) with paired bootstrap CIs and a perturbation-validated LLM judge (343 cases).
+- **Result:** The tuned 7B matched the prompted frontier model on the DSL (**87.0%** validity; replicated at **82.6%** on Granite 4.1 8B and **84.8%** on MiMo-7B-RL) at **9.4× lower cost per valid output** than direct frontier XML, while remaining less valid than direct XML (**97.8%**): a cost/quality tradeoff, not a drop-in replacement.
+
+### [grammar-jump-forward](https://github.com/rafaelmarins2003/grammar-jump-forward) & [llama.cpp-jf](https://github.com/rafaelmarins2003/llama.cpp-jf) · C++, Rust, Python
+Added a `--spec-type grammar` speculative-decoding draft proposer to `llama.cpp` that batches `llguidance`-forced tokens for single-pass target-model verification without an auxiliary model, with C++ unit tests and a Rust buffer-bounds fix in `llguidance`.
+- **Result:** Paired benchmark on 200 frozen prompts / 800 requests (RTX 2080 Ti, `Q4_K_M`) measured **1.358× end-to-end** [95% CI: 1.331–1.396] and **1.658× decode-only** on `Qwen3-8B`, and **1.122×** on `Qwen3-4B`.
+- **Decision:** Stopped cleanly and published as a negative result: missed both the preregistered **1.40×** speedup target and the output-preservation criterion (4/198 and 5/200 parsed-output divergences).
+
+### [quantization-ptbr](https://github.com/RianMaia/quantization-ptbr) *(with Rian Maia)* · Python, Qdrant
+1M-passage Brazilian Portuguese retrieval benchmark (Quati) comparing `float32`, `int8`, and `binary` quantization in Qdrant with frozen embedding envelopes, explicit memory contracts, and reproducible manifests.
+- **Result:** Diagnosed why binary quantization collapses (`nDCG@10`: **0.4655 → 0.0773**, with 323 of 768 dimensions sign-degenerate, leaving 42.3% of the bit budget) and showed that under `always_ram: true`, compression increased provisioned memory across every quantized arm relative to `float32`.
+
+---
+
+## What I Build in Production
+
+- **Governed AI over semantic layers:** Architected an enterprise HR assistant in Microsoft Teams alongside Amazon QuickSight dashboards where the LLM never writes SQL and never sees raw data. Tool calls validate against a versioned `dbt` / MetricFlow registry, SQL compiles deterministically on Athena, user identity (Entra ID / IAM Identity Center) is enforced once in AWS Lake Formation (deny-by-default), PII is pseudonymized at write time (incremental Python connectors → S3 raw zone, Step Functions), small groups are suppressed, cited numbers are verified before delivery, and AWS CDK deployment gates test permissions, anonymization, and chat-vs-dashboard parity.
+- **Small-model distillation & local inference:** Fine-tuned `Qwen2.5-7B` (QLoRA) on a month of production frontier-LLM outputs to replace the frontier call in parallel-retrieval query expansion, served locally via `vLLM`. Built a local metadata-extraction layer on a single 24 GB GPU combining a quantized `Qwen3.6-35B-A3B` multi-agent pipeline (`LangGraph`) with a quantized local OCR model.
+- **Hybrid retrieval & analytical data platforms:** Production hybrid RAG over large technical PDF corpora (~750K vectors in `Qdrant` with `BGE-M3` dense + `BM25` + reranking; `pgvector`; `Neo4j` GraphRAG) across managed APIs and fully self-hosted stacks, plus multi-tenant analytical warehouses (`dbt`, `ClickHouse`, `Airflow`, `Airbyte`) with text-to-SQL agents.
+- **Multi-tenant AI backends & architecture:** `FastAPI`, async `SQLAlchemy`, `PostgreSQL` with Row-Level Security, `Redis`, provider-neutral model routing (`Pydantic AI`), per-token usage metering on an immutable ledger with idempotent paid calls, and least-privilege AWS/GCP infrastructure with audit trails that reconstruct why a specific user saw a specific number. Architectural decisions ship with explicit build-vs-buy, self-hosted-vs-managed, risk, and fallback tradeoffs.
+
+---
+
+## 2027 Focus
+
+Moving deeper into the inference stack with hand-written, profiler-driven work while shipping completed research:
+
+- **Research & technical writing:** Submitting a peer-reviewed paper derived from the B.Eng. thesis and publishing the `grammar-jump-forward` negative-result write-up.
+- **CUDA & memory-bound LLM kernels:** Measuring hardware bandwidth baselines, building a reusable CUDA-event benchmark harness, and writing memory-bound kernels (reductions, online softmax, fused RMSNorm) profiled with Nsight Compute across Turing (`RTX 2080 Ti`) and Ampere (`RTX 3060`).
+- **Quantized GEMV & `llama.cpp`:** Building an `mmap` GGUF reader and hand-written quantized GEMV kernels (`Q8_0` / `dp4a`, `Q4_0`) benchmarked against `llama.cpp`, paired with upstream C++/CUDA contributions.
+- **Post-training × quantization:** Measuring quality, latency, and VRAM tradeoffs for quantized fine-tuned small models and heterogeneous multi-GPU serving.
+
+---
+
+## Stack & Background
+
+- **Inference & Low-Level:** `llama.cpp` (C++), `vLLM`, CUDA *(active focus)*, constrained & speculative decoding, quantization (`GGUF`, `NF4`, `int8`, `binary`), `Rust` *(patch-level)*
+- **Post-Training & Evaluation:** SFT, `LoRA` / `QLoRA`, teacher distillation, `PyTorch`, `Transformers`, `PEFT`, preregistered protocols, paired bootstrap CIs, perturbation-validated judges, failure analysis
+- **AI Systems & Backend:** `Python`, `FastAPI`, `Pydantic AI`, `LangGraph`, `PostgreSQL` (RLS, `pgvector`), `Redis`, `Qdrant`, `Neo4j`, `Docker`, `AWS` (`CDK`, `Athena`, `Lake Formation`, `Bedrock`, `Step Functions`, `Lambda`), `GCP`
+- **Data & Semantic Layer:** `SQL`, `dbt`, `MetricFlow`, `ClickHouse`, `Airflow`, `Airbyte`, `QuickSight`
+- **Education:** B.Eng. in Computer Engineering, UNIFOR (2026; coursework and thesis completed, GIA-PSI research group). Former Huawei Certified Instructor & TA in AI, 5G, and cloud computing.
