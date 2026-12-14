@@ -1,6 +1,6 @@
-<svg viewBox="0 0 1280 360" width="1280" height="360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rafael Marins Florenzano: AI Systems Engineer specializing in small-model specialization, inference, and empirical evaluation. Visual end-to-end systems pipeline from raw data through governed semantics and distilled local inference to 2027 low-level CUDA and llama.cpp work.">
+<svg viewBox="0 0 1280 360" width="1280" height="360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rafael Marins Florenzano: AI Systems Engineer specializing in small-model specialization, inference, and empirical evaluation. Visual end-to-end systems pipeline from raw data through governed verification into governed AI and data, distilled and local LLMs, retrieval and evaluation, and GPU inference.">
   <title>Rafael Marins Florenzano: AI Systems, Post-Training &amp; Inference</title>
-  <desc>Architectural pipeline diagram: identity module connected via animated flow rails from raw data through a governed policy gate into production systems, small/local models, preregistered evaluation, and the 2027 lower-stack CUDA and llama.cpp track.</desc>
+  <desc>Architectural pipeline diagram: identity module connected via animated flow rails from raw data through a governed policy gate into governed AI and data, distilled and local LLMs, retrieval and evaluation, and GPU inference.</desc>
   <defs>
     <pattern id="grid-hero" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="12" cy="12" r="0.9" fill="#182233"/>
@@ -46,42 +46,34 @@
 
   <!-- LEFT IDENTITY CARD (x=36..592, y=34..326) -->
   <rect x="36" y="34" width="556" height="292" rx="14" fill="#0E1420" stroke="#223147" stroke-width="1.4"/>
-  <rect x="36" y="58" width="3.5" height="52" rx="1.75" fill="#34D399"/>
+  <rect x="36" y="76" width="3.5" height="52" rx="1.75" fill="#34D399"/>
 
-  <text x="64" y="74" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#34D399" letter-spacing="1.4">AI SYSTEMS · POST-TRAINING · INFERENCE</text>
-  <text x="64" y="122" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#F1F5F9" letter-spacing="-0.5">Rafael Marins Florenzano</text>
+  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#34D399" letter-spacing="1.4">AI SYSTEMS · POST-TRAINING · INFERENCE</text>
+  <text x="64" y="140" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#F1F5F9" letter-spacing="-0.5">Rafael Marins Florenzano</text>
 
   <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#94A3B8">
-    <text x="64" y="160">Turning raw data into systems people trust enough</text>
-    <text x="64" y="184">to use daily, backed by preregistered evaluation.</text>
+    <text x="64" y="178">Turning raw data into systems people trust enough</text>
+    <text x="64" y="202">to use daily, backed by preregistered evaluation.</text>
   </g>
 
-  <line x1="64" y1="212" x2="564" y2="212" stroke="#1A2536" stroke-width="1"/>
+  <line x1="64" y1="232" x2="564" y2="232" stroke="#1A2536" stroke-width="1"/>
 
-  <!-- Crisp metadata chips (Row 1) -->
+  <!-- Crisp metadata chips -->
   <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5">
     <!-- Chip 1: BR / IT Citizen -->
-    <rect x="64" y="230" width="188" height="32" rx="8" fill="#131B2A" stroke="#233248"/>
-    <g transform="translate(76, 240)">
+    <rect x="64" y="252" width="188" height="32" rx="8" fill="#131B2A" stroke="#233248"/>
+    <g transform="translate(76, 262)">
       <rect x="0" y="0" width="4.5" height="12" rx="1" fill="#009246"/>
       <rect x="4.5" y="0" width="4.5" height="12" fill="#F1F5F9"/>
       <rect x="9" y="0" width="4.5" height="12" rx="1" fill="#CE2B37"/>
     </g>
-    <text x="98" y="250" fill="#D5E0EE">BR · IT (EU Citizen)</text>
+    <text x="98" y="272" fill="#D5E0EE">BR · IT (EU Citizen)</text>
 
-    <!-- Chip 2: Relocation -->
-    <rect x="260" y="230" width="164" height="32" rx="8" fill="#131B2A" stroke="#233248"/>
-    <circle cx="274" cy="246" r="3" fill="#38BDF8"/>
-    <text x="285" y="250" fill="#D5E0EE">Fortaleza → PT '27</text>
-
-    <!-- Chip 3: Degree -->
-    <rect x="432" y="230" width="132" height="32" rx="8" fill="#131B2A" stroke="#233248"/>
-    <circle cx="446" cy="246" r="3" fill="#A78BFA"/>
-    <text x="457" y="250" fill="#D5E0EE">Comp. Eng. '26</text>
+    <!-- Chip 2: Degree -->
+    <rect x="264" y="252" width="144" height="32" rx="8" fill="#131B2A" stroke="#233248"/>
+    <circle cx="278" cy="268" r="3" fill="#A78BFA"/>
+    <text x="290" y="272" fill="#D5E0EE">Comp. Eng. '26</text>
   </g>
-
-  <!-- Subtle bottom status line inside card -->
-  <text x="64" y="297" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">Negative results reported as measured · Open to EU / US / Remote</text>
 
   <!-- RIGHT PIPELINE SCHEMATIC (x=620..1244, y=34..326) -->
   <rect x="620" y="34" width="624" height="292" rx="14" fill="#0E1420" stroke="#223147" stroke-width="1.4"/>
@@ -144,18 +136,18 @@
     <rect x="922" y="145" width="300" height="46" rx="10" fill="#131B2A" stroke="#23344C" stroke-width="1.2"/>
     <rect x="922" y="155" width="3.5" height="26" rx="1.75" fill="#38BDF8"/>
     <text x="938" y="165" font-size="12" font-weight="700" fill="#F1F5F9">DISTILLED &amp; LOCAL LLM</text>
-    <text x="938" y="181" font-size="11" fill="#8B9EB7">7B QLoRA · 35B-A3B · vLLM · llama.cpp</text>
+    <text x="938" y="181" font-size="11" fill="#8B9EB7">QLoRA · SFT · vLLM · llama.cpp</text>
 
     <!-- Track 3: Retrieval & Eval -->
     <rect x="922" y="201" width="300" height="46" rx="10" fill="#131B2A" stroke="#23344C" stroke-width="1.2"/>
     <rect x="922" y="211" width="3.5" height="26" rx="1.75" fill="#A78BFA"/>
     <text x="938" y="221" font-size="12" font-weight="700" fill="#F1F5F9">RETRIEVAL &amp; EVAL</text>
-    <text x="938" y="237" font-size="11" fill="#8B9EB7">750K Hybrid RAG · Preregistered CIs</text>
+    <text x="938" y="237" font-size="11" fill="#8B9EB7">Hybrid RAG · Preregistered CIs</text>
 
-    <!-- Track 4: 2027 Lower Stack -->
-    <rect x="922" y="257" width="300" height="46" rx="10" fill="#131B2A" stroke="#3B2E14" stroke-width="1.2"/>
+    <!-- Track 4: GPU Inference -->
+    <rect x="922" y="257" width="300" height="46" rx="10" fill="#131B2A" stroke="#23344C" stroke-width="1.2"/>
     <rect x="922" y="267" width="3.5" height="26" rx="1.75" fill="#F59E0B"/>
-    <text x="938" y="277" font-size="12" font-weight="700" fill="#FDE68A">2027 · LOWER STACK</text>
-    <text x="938" y="293" font-size="11" fill="#94A3B8">CUDA Kernels · GGUF GEMV · Upstream</text>
+    <text x="938" y="277" font-size="12" font-weight="700" fill="#F1F5F9">GPU INFERENCE</text>
+    <text x="938" y="293" font-size="11" fill="#8B9EB7">CUDA · C++ · GGUF · Nsight</text>
   </g>
 </svg>

@@ -1,4 +1,4 @@
-<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quantization-ptbr: 1M-passage Brazilian Portuguese vector index compression benchmark in Qdrant with Rian Maia. Diagnosed binary collapse (nDCG@10 from 0.4655 to 0.0773 due to 323 of 768 sign-degenerate dimensions) and proved compression increased provisioned RAM under always_ram: true.">
+<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quantization-ptbr: 1M-passage Brazilian Portuguese vector index compression benchmark in Qdrant. Diagnosed binary collapse (nDCG@10 from 0.4655 to 0.0773 due to 323 of 768 sign-degenerate dimensions) and proved compression increased provisioned RAM under always_ram: true.">
   <title>quantization-ptbr: Vector Compression Benchmark</title>
   <desc>Project card with vector sign-degeneracy schematic and nDCG@10 comparison bars showing binary quantization collapse and memory overhead under always_ram.</desc>
   <defs>
@@ -71,7 +71,7 @@
   <text x="85" y="180" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" fill="#64748B">degenerate</text>
 
   <!-- Right Copy & nDCG Bars (x=162..606) -->
-  <text x="162" y="75" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Qdrant float32 / int8 / binary retrieval study on Quati (w/ Rian Maia).</text>
+  <text x="162" y="75" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Qdrant float32 / int8 / binary retrieval study on Quati.</text>
 
   <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
     <!-- Bar 1: float32 baseline (0.4655 => w=320 of 360) -->
