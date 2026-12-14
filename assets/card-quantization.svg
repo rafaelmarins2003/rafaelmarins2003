@@ -1,5 +1,5 @@
-<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quantization-ptbr — 1M-passage Brazilian Portuguese vector index compression benchmark in Qdrant with Rian Maia. Diagnosed binary collapse (nDCG@10 from 0.4655 to 0.0773 due to 323 of 768 sign-degenerate dimensions) and proved compression increased provisioned RAM under always_ram: true.">
-  <title>quantization-ptbr — Vector Compression Benchmark</title>
+<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quantization-ptbr: 1M-passage Brazilian Portuguese vector index compression benchmark in Qdrant with Rian Maia. Diagnosed binary collapse (nDCG@10 from 0.4655 to 0.0773 due to 323 of 768 sign-degenerate dimensions) and proved compression increased provisioned RAM under always_ram: true.">
+  <title>quantization-ptbr: Vector Compression Benchmark</title>
   <desc>Project card with vector sign-degeneracy schematic and nDCG@10 comparison bars showing binary quantization collapse and memory overhead under always_ram.</desc>
   <defs>
     <pattern id="grid-qpt" width="24" height="24" patternUnits="userSpaceOnUse">

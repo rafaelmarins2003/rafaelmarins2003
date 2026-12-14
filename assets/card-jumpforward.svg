@@ -1,4 +1,4 @@
-<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="grammar-jump-forward and llama.cpp-jf — speculative grammar proposer for llama.cpp using llguidance forced tokens (C++, Rust, Python). Measured 1.358x end-to-end [95% CI: 1.331–1.396] and 1.658x decode-only on Qwen3-8B; stopped cleanly below the preregistered 1.40x target and output-preservation criterion.">
+<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="grammar-jump-forward and llama.cpp-jf: speculative grammar proposer for llama.cpp using llguidance forced tokens (C++, Rust, Python). Measured 1.358x end-to-end [95% CI: 1.331, 1.396] and 1.658x decode-only on Qwen3-8B; stopped cleanly below the preregistered 1.40x target and output-preservation criterion.">
   <title>grammar-jump-forward &amp; llama.cpp-jf</title>
   <desc>Project card with jump-forward token-skip schematic and preregistered speedup gauge showing 1.358x measured versus the 1.40x hypothesis gate.</desc>
   <defs>
@@ -59,7 +59,7 @@
        1.358x => 0.358 * 880 = 315px (ends x=477)
        1.400x => 0.400 * 880 = 352px (x=514) -->
   <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
-    <text x="162" y="99" font-size="12" font-weight="700" fill="#38BDF8">1.358× e2e [1.331–1.396]</text>
+    <text x="162" y="99" font-size="12" font-weight="700" fill="#38BDF8">1.358× e2e [1.331, 1.396]</text>
     <text x="514" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#F59E0B">1.40× gate</text>
 
     <rect x="162" y="110" width="440" height="16" rx="4" fill="#0E1420" stroke="#223147"/>

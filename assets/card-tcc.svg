@@ -1,5 +1,5 @@
-<svg viewBox="0 0 1280 196" width="1280" height="196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="semantic-compression-tcc — B.Eng. thesis: compact BPMN 2.0 DSL and deterministic transpiler (1,021 of 1,021 XSD valid, 81% fewer tokens). QLoRA-tuned Qwen2.5-Coder-7B ($0.47) reaches 87.0% validity at 9.4x lower cost per valid output than direct frontier XML (97.8%), an explicit cost/quality tradeoff.">
-  <title>semantic-compression-tcc — B.Eng. Thesis</title>
+<svg viewBox="0 0 1280 196" width="1280" height="196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="semantic-compression-tcc (B.Eng. thesis): compact BPMN 2.0 DSL and deterministic transpiler (1,021 of 1,021 XSD valid, 81% fewer tokens). QLoRA-tuned Qwen2.5-Coder-7B ($0.47) reaches 87.0% validity at 9.4x lower cost per valid output than direct frontier XML (97.8%), an explicit cost/quality tradeoff.">
+  <title>semantic-compression-tcc (B.Eng. Thesis)</title>
   <desc>Full-width project card showing the semantic compression pipeline from natural language to compact BPMN-DSL to deterministic XSD-valid XML, alongside measured token compression and cost/validity tradeoff metrics.</desc>
   <defs>
     <pattern id="grid-tcc" width="24" height="24" patternUnits="userSpaceOnUse">

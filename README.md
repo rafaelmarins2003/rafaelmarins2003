@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-pipeline.svg" width="100%" alt="Rafael Marins Florenzano — AI Systems, Post-Training, and Inference. End-to-end systems pipeline from raw data through governed verification into production AI, distilled and local LLMs, retrieval and preregistered evaluation, and 2027 lower-stack CUDA and llama.cpp work." />
+  <img src="./assets/hero-pipeline.svg" width="100%" alt="Rafael Marins Florenzano: AI Systems, Post-Training, and Inference. End-to-end systems pipeline from raw data through governed verification into production AI, distilled and local LLMs, retrieval and preregistered evaluation, and 2027 lower-stack CUDA and llama.cpp work." />
 </div>
 
 <p align="center">
@@ -12,12 +12,12 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/rafaelmarins2003/semantic-compression-tcc"><img src="./assets/card-tcc.svg" width="100%" alt="semantic-compression-tcc — B.Eng. thesis: compact BPMN 2.0 DSL and deterministic transpiler (1,021/1,021 XSD valid, -81% output tokens). QLoRA Qwen2.5-Coder-7B ($0.47) reaches 87.0% validity at 9.4x lower cost per valid output than direct frontier XML (97.8%)." /></a>
+  <a href="https://github.com/rafaelmarins2003/semantic-compression-tcc"><img src="./assets/card-tcc.svg" width="100%" alt="semantic-compression-tcc (B.Eng. thesis): compact BPMN 2.0 DSL and deterministic transpiler (1,021/1,021 XSD valid, 81% fewer output tokens). QLoRA Qwen2.5-Coder-7B ($0.47) reaches 87.0% validity at 9.4x lower cost per valid output than direct frontier XML (97.8%)." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rafaelmarins2003/grammar-jump-forward"><img src="./assets/card-jumpforward.svg" width="49%" alt="grammar-jump-forward and llama.cpp-jf — speculative grammar proposer in llama.cpp via llguidance (C++, Rust, Python). Measured 1.358x end-to-end and 1.658x decode-only on Qwen3-8B; stopped cleanly below the preregistered 1.40x gate." /></a>
-  <a href="https://github.com/RianMaia/quantization-ptbr"><img src="./assets/card-quantization.svg" width="49%" alt="quantization-ptbr — 1M-passage Brazilian Portuguese Qdrant compression benchmark with Rian Maia. Diagnosed binary collapse (nDCG@10 0.4655 to 0.0773, 323/768 sign-degenerate dimensions) and higher provisioned RAM under always_ram: true." /></a>
+  <a href="https://github.com/rafaelmarins2003/grammar-jump-forward"><img src="./assets/card-jumpforward.svg" width="49%" alt="grammar-jump-forward and llama.cpp-jf: speculative grammar proposer in llama.cpp via llguidance (C++, Rust, Python). Measured 1.358x end-to-end and 1.658x decode-only on Qwen3-8B; stopped cleanly below the preregistered 1.40x gate." /></a>
+  <a href="https://github.com/RianMaia/quantization-ptbr"><img src="./assets/card-quantization.svg" width="49%" alt="quantization-ptbr: 1M-passage Brazilian Portuguese Qdrant compression benchmark with Rian Maia. Diagnosed binary collapse (nDCG@10 0.4655 to 0.0773, 323/768 sign-degenerate dimensions) and higher provisioned RAM under always_ram: true." /></a>
 </p>
 
 <div align="center">

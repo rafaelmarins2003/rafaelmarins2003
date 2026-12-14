@@ -1,5 +1,5 @@
 <svg viewBox="0 0 1280 220" width="1280" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2027 engineering trajectory moving down the inference stack: Stage 01 Ship Research (active: B.Eng. thesis paper submission and grammar-jump-forward negative-result write-up), Stage 02 CUDA Kernels (in progress: bandwidth baselines, harness, reduction, online softmax, fused RMSNorm, Nsight Compute on RTX 2080 Ti and 3060), Stage 03 GGUF and llama.cpp (Q2-Q3 2027: C++ mmap GGUF reader, Q8_0 dp4a and Q4_0 GEMV, upstream PRs), Stage 04 Serving and Quant (late 2027: fine-tune to quantize tradeoffs and heterogeneous dual-GPU serving).">
-  <title>2027 Focus — Moving Down the Inference Stack</title>
+  <title>2027 Focus: Moving Down the Inference Stack</title>
   <desc>Four-stage horizontal progression pipeline detailing active and planned 2027 systems, CUDA, llama.cpp, and quantization work.</desc>
   <defs>
     <pattern id="grid-rm" width="24" height="24" patternUnits="userSpaceOnUse">
