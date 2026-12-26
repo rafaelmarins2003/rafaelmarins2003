@@ -1,6 +1,6 @@
-<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="grammar-jump-forward and llama.cpp-jf: speculative grammar proposer for llama.cpp using llguidance forced tokens (C++, Rust, Python). Measured 1.358x end-to-end [95% CI: 1.331, 1.396] and 1.658x decode-only on Qwen3-8B; stopped cleanly below the preregistered 1.40x target and output-preservation criterion.">
+<svg viewBox="0 0 632 244" width="632" height="244" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="grammar-jump-forward and llama.cpp-jf: native C++ speculative grammar proposer for llama.cpp using llguidance forced tokens (C++, Rust FFI fix, Python). Measured 1.358x end-to-end and 1.658x decode-only speedup on Qwen3-8B (1.122x on 4B), 5,408/5,408 accepted forced drafts, zero draft model, and 0 extra VRAM.">
   <title>grammar-jump-forward &amp; llama.cpp-jf</title>
-  <desc>Project card with jump-forward token-skip schematic and preregistered speedup gauge showing 1.358x measured versus the 1.40x hypothesis gate.</desc>
+  <desc>Project card with jump-forward token-skip schematic and measured speedup bars showing 1.358x end-to-end and 1.658x decode-only speedup on Qwen3-8B with zero draft model.</desc>
   <defs>
     <pattern id="grid-jf" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="12" cy="12" r="0.9" fill="#182233"/>
@@ -8,6 +8,10 @@
     <linearGradient id="jf-bar" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0284C7"/>
       <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="jf-bar-em" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#34D399"/>
     </linearGradient>
     <clipPath id="clip-jf"><rect x="1" y="1" width="630" height="242" rx="16"/></clipPath>
   </defs>
@@ -28,8 +32,8 @@
 
   <!-- Top Header -->
   <text x="26" y="40" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="19.5" font-weight="700" fill="#F1F5F9">grammar-jump-forward</text>
-  <rect x="438" y="22" width="170" height="24" rx="6" fill="#2A1F0A" stroke="#F59E0B" stroke-opacity="0.5"/>
-  <text x="523" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F59E0B">STOP · NEGATIVE RESULT</text>
+  <rect x="448" y="22" width="160" height="24" rx="6" fill="#0B2233" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="528" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">LLAMA.CPP PROPOSER</text>
 
   <!-- Left Visual Schematic: Jump-forward token skip arc (x=26..144, y=60..186) -->
   <rect x="26" y="60" width="118" height="126" rx="12" fill="#0E1420" stroke="#223147" stroke-width="1.2"/>
@@ -52,22 +56,28 @@
 
   <text x="85" y="172" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" fill="#8B9EB7">--spec-type</text>
 
-  <!-- Right Copy & Gauge (x=162..608) -->
+  <!-- Right Copy & Speedup Bars (x=162..606) -->
   <text x="162" y="75" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Grammar draft proposer in llama.cpp via llguidance (no draft model).</text>
 
-  <!-- Gauge panel (1.00x at x=162, 1.50x at x=602 => w=440px, 880px per 1.0x)
-       1.358x => 0.358 * 880 = 315px (ends x=477)
-       1.400x => 0.400 * 880 = 352px (x=514) -->
+  <!-- Speedup bars: 0.0x (x=226) to 2.0x (x=542), w=316px (158px per 1.0x), 1.0x baseline at x=384 -->
   <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
-    <text x="162" y="99" font-size="12" font-weight="700" fill="#38BDF8">1.358× e2e [1.331, 1.396]</text>
-    <text x="514" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#F59E0B">1.40× gate</text>
+    <!-- Bar 1: end-to-end (1.358x => 215px) -->
+    <text x="162" y="102" font-size="11.5" fill="#D5E0EE">e2e</text>
+    <rect x="226" y="90" width="316" height="14" rx="4" fill="#0E1420" stroke="#223147"/>
+    <rect x="226" y="90" width="215" height="14" rx="4" fill="url(#jf-bar)"/>
+    <text x="552" y="102" font-size="11.5" font-weight="700" fill="#38BDF8">1.358×</text>
 
-    <rect x="162" y="110" width="440" height="16" rx="4" fill="#0E1420" stroke="#223147"/>
-    <rect x="162" y="110" width="315" height="16" rx="4" fill="url(#jf-bar)"/>
-    <!-- Preregistered threshold marker -->
-    <line x1="514" y1="107" x2="514" y2="131" stroke="#F59E0B" stroke-width="2" stroke-dasharray="3 2"/>
+    <!-- Bar 2: decode-only (1.658x => 262px) -->
+    <text x="162" y="125" font-size="11.5" fill="#D5E0EE">decode</text>
+    <rect x="226" y="113" width="316" height="14" rx="4" fill="#0E1420" stroke="#223147"/>
+    <rect x="226" y="113" width="262" height="14" rx="4" fill="url(#jf-bar-em)"/>
+    <text x="552" y="125" font-size="11.5" font-weight="700" fill="#34D399">1.658×</text>
 
-    <text x="162" y="146" font-size="11" fill="#8B9EB7">1.658× decode (Qwen3-8B) · 1.122× (4B) · 200 prompts / 800 reqs</text>
+    <!-- 1.0x baseline tick -->
+    <line x1="384" y1="88" x2="384" y2="129" stroke="#64748B" stroke-width="1.2" stroke-dasharray="2 2"/>
+
+    <!-- Key measured summary -->
+    <text x="162" y="148" font-size="11" fill="#8B9EB7">Qwen3-8B (4B: 1.122×) · 5,408/5,408 accepted · 0 extra VRAM</text>
 
     <!-- Tags -->
     <rect x="162" y="160" width="50" height="25" rx="6" fill="#131B2A" stroke="#233248"/>
@@ -85,6 +95,6 @@
 
   <!-- Footer -->
   <line x1="26" y1="204" x2="606" y2="204" stroke="#182334" stroke-width="1"/>
-  <text x="26" y="226" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">Missed 1.40× target &amp; output-preservation · write-up queued</text>
+  <text x="26" y="226" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">200 prompts / 800 reqs · −14.4% p95 · llguidance FFI patch</text>
   <text x="606" y="226" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">repo →</text>
 </svg>

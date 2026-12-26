@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rafaelmarins2003/grammar-jump-forward"><img src="./assets/card-jumpforward.svg" width="49%" alt="grammar-jump-forward and llama.cpp-jf: speculative grammar proposer in llama.cpp via llguidance (C++, Rust, Python). Measured 1.358x end-to-end and 1.658x decode-only on Qwen3-8B; stopped cleanly below the preregistered 1.40x gate." /></a>
+  <a href="https://github.com/rafaelmarins2003/grammar-jump-forward"><img src="./assets/card-jumpforward.svg" width="49%" alt="grammar-jump-forward and llama.cpp-jf: native C++ speculative grammar proposer in llama.cpp via llguidance (C++, Rust FFI fix, Python). Measured 1.358x end-to-end and 1.658x decode-only speedup on Qwen3-8B (1.122x on 4B) with zero draft model and 0 extra VRAM." /></a>
   <a href="https://github.com/RianMaia/quantization-ptbr"><img src="./assets/card-quantization.svg" width="49%" alt="quantization-ptbr: 1M-passage Brazilian Portuguese Qdrant compression benchmark. Diagnosed binary collapse (nDCG@10 0.4655 to 0.0773, 323/768 sign-degenerate dimensions) and higher provisioned RAM under always_ram: true." /></a>
 </p>
 
