@@ -1,0 +1,12 @@
+process "Order Processing with Retry" {
+  start
+  -> service "Fetch data" #fetch
+  -> service "Validate"
+  -> xor "Valid?" {
+    ["yes"] -> service "Process" -> end
+    ["no"]  -> xor "Retry?" {
+                 ["yes"] -> #fetch
+                 ["no"]  -> end:error "Invalid"
+               }
+  }
+}
